@@ -11,7 +11,7 @@ Consider this a guide that shows what our main priorities are. Some things can h
 
 ## Now (Year 1): foundations and the first hour for new users
 
-- **Governance:** a short charter, named stewards (Compiler, VAPI, Tooling and docs), and merge rights for trusted reviewers in each area.
+- **Governance:** a short charter, named stewards (Compiler, VAPI, Tooling and docs), and code review rights for trusted reviewers in each area.
 - **Hosting:** the GitHub organisation; the website at [neovala.dev](https://neovala.dev) and docs at [docs.neovala.dev](https://docs.neovala.dev).
 - **Language stability first:** work through the GObject gap list, fix compiler crashes and wrong C output, add a regression test for each fix, and publish a stability and deprecation policy.
 - **Documentation:** a docs site ([docs.neovala.dev](https://docs.neovala.dev)), a non-GTK "start here" path, code samples built in CI, GTK4 and Libadwaita tutorial series, and fully documenting the Valadoc `--wiki` option.
@@ -33,9 +33,9 @@ Consider this a guide that shows what our main priorities are. Some things can h
 - A reference library callable from Python, JavaScript and Ruby through GObject Introspection.
 - An "Are We X Yet?" tracker, a "Rewrite It In NeoVala" hackathon and a mentorship programme.
 
-## Ideas, not plans
+## Potential Ideas
 
-A package registry for VAPIs and a modern dependency model are ideas for later. NeoVala keeps Vala's current approach for now (pkg-config, installed and bundled VAPIs, Meson). The focus is the core language and its tooling.
+- A package registry for VAPIs.
 
 ## Compatibility note
 
