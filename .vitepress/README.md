@@ -13,5 +13,5 @@ Run locally with Bun:
 
 ```sh
 bun install
-bun run dev
+bun run docs:dev
 ```

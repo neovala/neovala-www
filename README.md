@@ -25,7 +25,7 @@ bun install
 Start the development server:
 
 ```sh
-bun run dev
+bun run docs:dev
 ```
 
 Then open the website in your browser at [http://127.0.0.1:5173](http://127.0.0.1:5173).
@@ -33,9 +33,9 @@ Then open the website in your browser at [http://127.0.0.1:5173](http://127.0.0.
 Other scripts:
 
 ```sh
-bun run build     # produce a static site in .vitepress/dist (and generate atom.xml)
-bun run preview   # preview the built site locally
-bun run format    # run prettier on the codebase
+bun run docs:build      # produce a static site in .vitepress/dist (and generate atom.xml)
+bun run docs:preview    # preview the built site locally
+bun run format          # run prettier on the codebase
 ```
 
 ## Translations

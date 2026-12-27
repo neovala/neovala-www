@@ -19,7 +19,7 @@
   - VitePress is a Vite and Vue-powered static site generator tailored for documentation and content sites.
   - Markdown-first authoring with full Vue component support inside pages.
 - The JavaScript toolchain is [Bun](https://bun.sh):
-  - Bun is the package manager (`bun install`), the task runner (`bun run dev/build/preview`), and the runtime for build-time scripts (for example `scripts/generate-atom.mjs`).
+  - Bun is the package manager (`bun install`), the task runner (`bun run docs:dev/docs:build/docs:preview`), and the runtime for build-time scripts (for example `scripts/generate-atom.mjs`).
   - A single `bun` binary replaces what used to require both Node.js and a separate package manager.
 - Page content is written using the [CommonMark](https://commonmark.org/) implementation of [markdown](https://daringfireball.net/projects/markdown/).
   - Markdown files are human readable.

@@ -2,7 +2,7 @@
 
 ## Directories
 
-- `.github/` - GitHub-specific data is stored here. `.github/workflows/deploy-website.yaml` installs Bun, builds the site with `bun run build`, and publishes `.vitepress/dist` to the `gh-pages` branch via [peaceiris/actions-gh-pages](https://github.com/peaceiris/actions-gh-pages).
+- `.github/` - GitHub-specific data is stored here. `.github/workflows/deploy-website.yaml` installs Bun, builds the site with `bun run docs:build`, and deploys `.vitepress/dist` to GitHub Pages with [actions/upload-pages-artifact](https://github.com/actions/upload-pages-artifact) and [actions/deploy-pages](https://github.com/actions/deploy-pages).
 - `.vitepress/` - VitePress configuration, custom theme, and data modules.
   - `config.mjs` - Site metadata, locales, markdown/shiki configuration, and `<head>` tags.
   - `data/` - Site-wide data loaded by Vue components and layouts (`site.js`, `showcase-items.json`).
@@ -27,13 +27,13 @@
 
 ## Root files
 
-- **`package.json`** - Lists the JavaScript dependencies (VitePress, Vue, Sass, gray-matter, Prettier) and the `bun run` tasks (`dev`, `build`, `preview`, `format`).
+- **`package.json`** - Lists the JavaScript dependencies (VitePress, Vue, Sass, gray-matter, Prettier) and the `bun run` tasks (`docs:dev`, `docs:build`, `docs:preview`, `format`).
 - **`bun.lock`** - Bun's lockfile, committed for reproducible installs.
 - **`.vitepress/config.mjs`** - The main VitePress configuration file.
 - `.editorconfig` - Cross-editor settings for keeping consistent formatting.
 - `.gitignore` - Defines files and directories that git should ignore (`node_modules/`, `.vitepress/cache/`, `.vitepress/dist/`, etc.).
 - `.prettierignore` - Defines files and directories that Prettier should ignore.
 - `.prettierrc` - Defines overrides for how Prettier should format code in this repository.
-- `Dockerfile` / `.devcontainer.json` - A Bun-based container image that runs `bun run dev` on port 5173 for a reproducible development environment.
+- `Dockerfile` / `.devcontainer.json` - A Bun-based container image that runs `bun run docs:dev` on port 5173 for a reproducible development environment.
 - `LICENSE` - The website's license information.
 - `README.md` - The repository's README file. The first file we expect people to read to understand the repository.
