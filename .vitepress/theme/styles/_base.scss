@@ -274,6 +274,18 @@ article ul li:first-child {
   margin-top: 0;
 }
 
+article table {
+  border-collapse: collapse;
+}
+
+article th,
+article td {
+  border: 1px solid var(--card-border-color);
+  padding: 0.5rem 0.75rem;
+  text-align: left;
+  vertical-align: top;
+}
+
 article img,
 iframe,
 picture {
