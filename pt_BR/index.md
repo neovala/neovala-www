@@ -1,7 +1,7 @@
 ---
 layout: home
-title: Linguagem de Programação Vala
-description: Vala é uma linguagem de programação orientada a objetos com um compilador auto-hospedado que gera código C e usa o sistema de tipos GObject.
+title: Linguagem de Programação NeoVala
+description: NeoVala é uma linguagem de programação orientada a objetos com um compilador auto-hospedado que gera código C e usa o sistema de tipos GObject.
 ---
 
 ```vala

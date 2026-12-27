@@ -1,4 +1,5 @@
 <script setup>
+import { withBase } from 'vitepress'
 import { computed, ref } from 'vue'
 import { data as allPosts } from '../data/posts.data.js'
 import { useI18n } from '../composables/useI18n.js'
@@ -27,7 +28,7 @@ const pagePosts = computed(() => {
 function authors(post) {
   const list = post.frontmatter.authors
   if (Array.isArray(list) && list.length > 0) return list.join(', ')
-  return 'The Vala Team'
+  return 'The NeoVala Team'
 }
 
 function formatDate(iso) {
@@ -49,7 +50,7 @@ function formatDate(iso) {
         <ul class="blog-posts">
           <li v-for="post in pagePosts" :key="post.url">
             <h2>
-              <a :href="post.url">{{ post.frontmatter.title }}</a>
+              <a :href="withBase(post.url)">{{ post.frontmatter.title }}</a>
             </h2>
             <p>{{ post.frontmatter.description }}</p>
             <span class="author">{{ authors(post) }}</span>

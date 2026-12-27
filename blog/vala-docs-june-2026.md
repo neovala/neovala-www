@@ -1,5 +1,6 @@
 ---
 layout: post
+hero: legacy
 title: Vala Documentation Updates - June 2026
 date: "2026-06-02"
 description: Highlighting the latest updates to the Vala Documentation website as of June 2026

@@ -1,5 +1,6 @@
 ---
 layout: post
+hero: legacy
 title: print("Hello Planet GNOME");
 date: "2023-10-11"
 description: Posts from the Vala blog are now appearing on Planet GNOME!

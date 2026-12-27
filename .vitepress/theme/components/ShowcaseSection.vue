@@ -1,4 +1,5 @@
 <script setup>
+import { withBase } from 'vitepress'
 import { useI18n } from '../composables/useI18n.js'
 import { useSiteData } from '../composables/useSiteData.js'
 import showcaseItems from '../../data/showcase-items.json'
@@ -14,10 +15,10 @@ const site = useSiteData()
       <li v-for="item in showcaseItems" :key="item.url">
         <a :href="item.url">
           <div class="image-frame">
-            <img :src="item.screenshot_path" :alt="item.name" />
+            <img :src="withBase(item.screenshot_path)" :alt="item.name" />
           </div>
           <div class="info">
-            <img aria-hidden="true" :src="item.icon_path" :alt="item.name" />
+            <img aria-hidden="true" :src="withBase(item.icon_path)" :alt="item.name" />
             <div class="text-info">
               <div class="title">{{ item.name }}</div>
               <p>{{ item.description }}</p>

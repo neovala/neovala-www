@@ -25,6 +25,9 @@
 
 .post-preview img {
   width: 100%;
+  /* The img has width/height attributes to reserve space; without this the
+     height attribute would be applied literally and stretch the image. */
+  height: auto;
   border-radius: 0.75rem 0.75rem 0 0;
 }
 

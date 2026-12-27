@@ -1,7 +1,7 @@
 ---
 layout: home
-title: Programovací jazyk Vala
-description: Vala je objektově orientovaný programovací jazyk s vlastním kompilátorem, který generuje kód v jazyce C a používá typový systém GObject.
+title: Programovací jazyk NeoVala
+description: NeoVala je objektově orientovaný programovací jazyk s vlastním kompilátorem, který generuje kód v jazyce C a používá typový systém GObject.
 ---
 
 ```vala

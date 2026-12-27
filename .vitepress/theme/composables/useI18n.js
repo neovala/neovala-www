@@ -1,4 +1,4 @@
-import { useData } from 'vitepress'
+import { useData, withBase } from 'vitepress'
 import { computed } from 'vue'
 import { localeMessages, defaultLocale, supportedLocales } from '../../locales/index.js'
 
@@ -22,5 +22,5 @@ export function useI18n() {
 
 export function localeLink(code, path = '/') {
   const normalized = path.startsWith('/') ? path : `/${path}`
-  return code === defaultLocale ? normalized : `/${code}${normalized}`
+  return withBase(code === defaultLocale ? normalized : `/${code}${normalized}`)
 }

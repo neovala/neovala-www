@@ -1,6 +1,6 @@
 # VitePress site source
 
-This directory houses the VitePress config, custom theme, locale strings, and shared data for [vala.dev](https://vala.dev).
+This directory houses the VitePress config, custom theme, locale strings, and shared data for [NeoVala](https://neovala.dev/).
 
 Entry points:
 

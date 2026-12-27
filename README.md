@@ -1,12 +1,12 @@
-# Vala on the Web
+# NeoVala on the Web
 
-Website of the Vala programming language. View the website here: https://vala.dev
+Website of the NeoVala programming language. View the website here: https://neovala.dev/
 
-You can contribute to the new documentation website here: https://github.com/vala-lang/vala-docs
+You can contribute to the new documentation website here: https://github.com/neovala/neovala-docs
 
 ## Reporting bugs and requesting features
 
-Feel free to [create a new issue](https://github.com/vala-lang/vala-www/issues/new/choose) or [participate in an existing one](https://github.com/vala-lang/vala-www/issues)
+Feel free to [create a new issue](https://github.com/neovala/neovala-www/issues/new/choose) or [participate in an existing one](https://github.com/neovala/neovala-www/issues)
 
 ## System Requirements
 
@@ -52,7 +52,7 @@ bun run format    # run prettier on the codebase
 
 - You must translate the About page and the Home page.
 - When translating `.vitepress/locales/<language>.js`, copy the English file first and replace each string over time.
-- Feel free to ask for help. You can ask in the issue you created or on the [discussions page](https://www.github.com/vala-www/discussions).
+- Feel free to ask for help. You can ask in the issue you created or on the [issues page](https://github.com/neovala/neovala-docs/issues).
 
 ## Adding new blog posts
 
@@ -85,7 +85,7 @@ Various people have contributed to this website in some way and, more people wil
 
 The Contributors section in the GitHub repository doesn't tell the whole story. There's a file called `humans.txt` (available in [/public/humans.txt](/public/humans.txt)) where contributor details can be added.
 
-Feel free to request for your details to be added or add them yourself if you have contributed to this project in any way. This is available for anyone to see if they visit: https://vala.dev/humans.txt.
+Feel free to request for your details to be added or add them yourself if you have contributed to this project in any way. This is available for anyone to see if they visit: https://neovala.dev/humans.txt.
 
 You can find out more about humans.txt at: https://humanstxt.org/.
 

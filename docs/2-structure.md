@@ -14,11 +14,11 @@
 - `<locale>/` (for example `cs/`, `fr/`, `pt_BR/`, `ru/`, `zh_CN/`) - Translations of the home, About, and blog pages. Each locale mirrors the structure at the repository root.
 - `index.md` - The English home page, rendered with the home layout.
 - `docs/` - The directory where this contributor guide lives.
-- `public/` - Static assets copied verbatim into the build output. Files in the root (`favicon.ico`, icons, `manifest.json`, `humans.txt`, `CNAME`, etc.) are served from the site root.
+- `public/` - Static assets copied verbatim into the build output. Files in the root (`favicon.ico`, icons, `site.webmanifest`, `humans.txt`, etc.) are served from the site root.
   - `fonts/` - Inter variable and static web fonts (`.woff` / `.woff2`).
   - `icons/` - Spritemap (containing icons used throughout the website) and showcase icons.
     - `showcase/` - Showcase icons.
-  - `img/` - Generic images used across the site. `vala-hero-wide.png` is used in link embeds and `vala-hero.png` is the default image for blog posts.
+  - `img/` - Generic images used across the site. `neovala-hero-wide.png` (1200×630) is used in link embeds (`og:image` / `twitter:image`), and `neovala-hero-800.png` / `neovala-hero-1600.png` are the 1× and 2× versions of the default image for blog posts, served through `srcset`. `vala-hero.png` (1920×1080) is the legacy hero for posts from before the NeoVala rebrand; those posts opt in with `hero: legacy` in their front matter.
   - `js/` - JavaScript files included via `<script>` tags.
 - `.vitepress/theme/styles/` - Sass/SCSS source for the custom theme. `main.scss` is the entry point imported by `theme/index.js`; it pulls in the baseline layers (`reset`, `typography`, `base`, `utils`) and the site chrome (`components/`). Page-specific layers (`index.scss`, `blog.scss`, `blog-post.scss`) are loaded from their matching Vue layout via `<style lang="scss">` so each page only ships the CSS it needs.
   - `components/` - Styles for small, reusable pieces of markup used across the site (header nav, footer, feature/CTA blocks, Shiki code blocks, etc.).

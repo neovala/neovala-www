@@ -5,7 +5,25 @@ import { data as allPosts } from '../data/posts.data.js'
 import { useI18n, localeLink } from '../composables/useI18n.js'
 
 const { t, code } = useI18n()
-const heroSrc = withBase('/img/vala-hero.png')
+// Posts from before the NeoVala rebrand opt in to the old artwork with
+// `hero: legacy` in their front matter. Everything else gets the new hero.
+const heroes = {
+  default: {
+    src: withBase('/img/neovala-hero-800.png'),
+    srcset: `${withBase('/img/neovala-hero-800.png')} 800w, ${withBase('/img/neovala-hero-1600.png')} 1600w`,
+    width: 1600,
+    height: 900
+  },
+  legacy: {
+    src: withBase('/img/vala-hero.png'),
+    width: 1920,
+    height: 1080
+  }
+}
+
+function heroFor(post) {
+  return heroes[post.frontmatter.hero] ?? heroes.default
+}
 
 const latest = computed(() => {
   const scoped = allPosts.filter((p) => p.locale === code.value)
@@ -16,7 +34,7 @@ const latest = computed(() => {
 function authors(post) {
   const list = post.frontmatter.authors
   if (Array.isArray(list) && list.length > 0) return list.join(', ')
-  return 'The Vala Team'
+  return 'The NeoVala Team'
 }
 
 function formatDate(iso) {
@@ -36,10 +54,17 @@ function formatDate(iso) {
       <a
         v-for="post in latest"
         :key="post.url"
-        :href="post.url"
+        :href="withBase(post.url)"
         class="post-preview"
       >
-        <img :src="heroSrc" :alt="t.default_image_description" />
+        <img
+          :src="heroFor(post).src"
+          :srcset="heroFor(post).srcset"
+          :sizes="heroFor(post).srcset ? '(min-width: 44rem) 700px, 100vw' : undefined"
+          :width="heroFor(post).width"
+          :height="heroFor(post).height"
+          :alt="post.frontmatter.hero === 'legacy' ? t.legacy_image_description : t.default_image_description"
+        />
         <div>
           <div>{{ post.frontmatter.title }}</div>
           <span>{{ authors(post) }}</span>

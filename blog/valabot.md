@@ -1,5 +1,6 @@
 ---
 layout: post
+hero: legacy
 title: "ValaBot: an AI coding assistant fine-tuned for Vala"
 date: "2024-05-09"
 description: An AI coding assistant fine-tuned for Vala and Gtk

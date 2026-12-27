@@ -13,6 +13,8 @@ import { join, relative, dirname } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import matter from 'gray-matter'
 
+const BASE_URL = (process.env.SITE_URL ?? site.base_url).replace(/\/$/, '')
+
 import { site } from '../.vitepress/data/site.js'
 import { localeMessages, defaultLocale, supportedLocales } from '../.vitepress/locales/index.js'
 
@@ -46,7 +48,7 @@ function blogDirFor(locale) {
 
 function urlFor(locale, file) {
   const rel = relative(ROOT, file).replace(/\\/g, '/').replace(/\.md$/, '')
-  return `${site.base_url}/${rel}/`
+  return `${BASE_URL}/${rel}/`
 }
 
 function toIsoDate(value) {
@@ -85,13 +87,13 @@ function feedFor(locale) {
 
   const t = localeMessages[locale] ?? localeMessages[defaultLocale]
   const feedPath = locale === defaultLocale ? '/atom.xml' : `/${locale}/atom.xml`
-  const selfHref = `${site.base_url}${feedPath}`
-  const indexHref = locale === defaultLocale ? `${site.base_url}/` : `${site.base_url}/${locale}/`
+  const selfHref = `${BASE_URL}${feedPath}`
+  const indexHref = locale === defaultLocale ? `${BASE_URL}/` : `${BASE_URL}/${locale}/`
   const updated = posts[0].updated
 
   const entries = posts
     .map((post) => {
-      const authorTags = (post.authors.length > 0 ? post.authors : ['The Vala Team'])
+      const authorTags = (post.authors.length > 0 ? post.authors : ['The NeoVala Team'])
         .map((name) => `    <author><name>${escapeXml(name)}</name></author>`)
         .join('\n')
       return `  <entry>
@@ -113,7 +115,7 @@ ${authorTags}
   <link rel="alternate" type="text/html" href="${escapeXml(indexHref)}"/>
   <id>${escapeXml(selfHref)}</id>
   <updated>${updated}</updated>
-  <generator uri="https://vitepress.dev">vala-www atom generator</generator>
+  <generator uri="https://vitepress.dev">neovala-www atom generator</generator>
 ${entries}
 </feed>
 `

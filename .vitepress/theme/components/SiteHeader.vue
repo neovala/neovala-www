@@ -3,7 +3,7 @@ import { ref, onMounted, onUnmounted, nextTick, watch } from 'vue'
 import { useRoute } from 'vitepress'
 import { useI18n, localeLink } from '../composables/useI18n.js'
 import { useSiteData } from '../composables/useSiteData.js'
-import ValaWordmark from './ValaWordmark.vue'
+import NeoValaWordmark from './NeoValaWordmark.vue'
 
 const props = defineProps({
   type: { type: String, default: 'standard' },
@@ -22,6 +22,8 @@ const links = [
   () => ({ text: t.value.documentation, href: site.value.docs_url }),
   () => ({ text: t.value.community, href: `${localeLink(code.value, '/')}#community` }),
   () => ({ text: t.value.blog, href: localeLink(code.value, '/blog/') }),
+  // Governance is only written in English, so every locale links to that page.
+  () => ({ text: t.value.governance, href: localeLink('en', '/governance/') }),
   () => ({ text: t.value.source_code, href: site.value.language_source_code_url })
 ]
 
@@ -64,7 +66,7 @@ watch(
       <nav>
         <div>
           <a :aria-label="t.home" :href="localeLink(code, '/')">
-            <ValaWordmark />
+            <NeoValaWordmark />
           </a>
         </div>
         <ul ref="menuRef" :class="{ open: menuOpen }">

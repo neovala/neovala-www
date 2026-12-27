@@ -21,7 +21,7 @@
   grid-template-columns: 1fr auto auto;
 }
 
-/* Align better with Vala Logo */
+/* Align better with NeoVala wordmark */
 .site-header nav ul,
 .site-header nav > :last-child {
   margin-left: 0.25rem;
@@ -42,8 +42,8 @@
 .site-header nav > :first-child svg {
   transition: fill 0.3s ease;
   fill: white;
-  width: 4rem;
-  height: 1.6rem;
+  width: 7rem;
+  height: 1.8rem;
 }
 
 .site-header nav > :first-child a:hover svg,

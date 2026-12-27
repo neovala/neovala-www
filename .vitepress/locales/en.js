@@ -9,14 +9,14 @@ export default {
   tagline: 'A Modern Programming Language For Native Application Development',
   get_started: 'Get Started',
   view_source_code: 'View Source Code',
-  why_vala: 'Why Vala?',
+  why_vala: 'Why NeoVala?',
   why_vala_syntax: 'Clear and familiar syntax - Based on C, C# and Java',
   why_vala_oop:
     'Object-oriented when you need it - Built-in support for classes, interfaces, inheritance and more, but you can also just use procedural programming features instead.',
   why_vala_memory:
-    "Automatic memory management without overhead - Vala uses ref counting by default, so you won't have to worry about managing memory in most programs",
+    "Automatic memory management without overhead - NeoVala uses ref counting by default, so you won't have to worry about managing memory in most programs",
   why_vala_c_interop:
-    'C interoperability - Use GObject-based C Libraries via binding files or call C functions directly from Vala',
+    'C interoperability - Use GObject-based C Libraries via binding files or call C functions directly from NeoVala',
   why_vala_native:
     'Compiles to native binaries - Extremely fast program execution times and no virtual machine or runtime environment is required to be installed for execution',
   why_vala_modern_features:
@@ -30,14 +30,14 @@ export default {
 
   performance: 'Performance',
   performance_description:
-    "Vala compiles code down to blazingly fast, fully native binaries. You're also able to reuse existing C Code in your Vala programs as well as generate C Code from Vala.",
+    "NeoVala compiles code down to blazingly fast, fully native binaries. You're also able to reuse existing C Code in your NeoVala programs as well as generate C Code from NeoVala.",
 
   open_source: 'Open-Source',
   open_source_description:
-    'Vala is free and open-source software. It has a great community that contributes to the compiler and develops lots of tooling.',
+    'NeoVala is free and open-source software. It has a great community that contributes to the compiler and develops lots of tooling.',
   tooling_documentation: 'Tooling Documentation',
 
-  learn_more_about_vala: 'Learn more about Vala',
+  learn_more_about_vala: 'Learn more about NeoVala',
   what_can_you_build: 'What can you build?',
 
   gui_applications: 'GUI Applications',
@@ -48,7 +48,7 @@ export default {
 
   command_line_programs: 'Command Line Programs',
   command_line_programs_description:
-    'Use a large standard library and many third-party libraries available for use in Vala.',
+    'Use a large standard library and many third-party libraries available for use in NeoVala.',
 
   libraries: 'Libraries',
   libraries_description:
@@ -62,27 +62,25 @@ export default {
 
   forums: 'Forums',
   forums_description:
-    "Ask questions related to Vala in the GNOME Discourse forums under the 'vala' tag.",
+    "Ask questions related to Vala and NeoVala in the GNOME Discourse forums under the 'vala' tag.",
   discourse_forums: 'Discourse Forums',
 
-  internals_chat: 'Internals Chat',
-  internals_chat_description:
-    'Talk to the developers or ask questions about how to contribute to Vala, use the Vala Matrix channel.',
-  matrix_room: 'Matrix Room',
 
   community_server: 'Community Server',
-  community_server_description: 'Connect with the community on the Discord server.',
+  community_server_description:
+    'Chat with the community and the developers, ask questions, or find out how to contribute on the Discord server.',
   discord_server: 'Discord Server',
 
   social_media: 'Social Media',
-  follow_vala_project: 'Follow the Vala project across these platforms',
-  made_by_vala_community: 'Made by the Vala Community',
+  follow_vala_project: 'Follow the NeoVala project across these platforms',
+  made_by_vala_community: 'Made by the NeoVala Community',
   view_website_source_code: "View The Website's Source Code",
 
   languages: 'Languages:',
   license_description: 'This work is licensed under a',
 
-  default_image_description: "Purple background with white text on center that says 'Vala'.",
+  default_image_description: "Purple background with white text on center that says 'NeoVala'.",
+  legacy_image_description: "Purple background with white text on center that says 'Vala'.",
 
   page_not_found: 'Error 404 - Page Not Found',
   page_not_found_description:
@@ -91,14 +89,13 @@ export default {
 
   current_versions: 'Current Versions',
   install_how: 'How to install',
-  stable: 'Stable',
-  stable_lts: 'Stable Long-term Support',
   devel: 'Development',
 
   roadmap: 'Roadmap',
+  governance: 'Governance',
 
-  site_title: 'Vala Programming Language',
+  site_title: 'NeoVala Programming Language',
   site_description:
-    'Vala is an object-oriented programming language with a self-hosting compiler that generates C code and uses the GObject type system.',
+    'NeoVala is an object-oriented programming language with a self-hosting compiler that generates C code and uses the GObject type system.',
   lang_label: 'English'
 }

@@ -50,7 +50,9 @@ export default createContentLoader(POST_PATTERNS, {
           title: page.frontmatter.title ?? '',
           date: normalizeDate(page.frontmatter.date),
           description: page.frontmatter.description ?? '',
-          authors: page.frontmatter.authors ?? []
+          authors: page.frontmatter.authors ?? [],
+          // `legacy` selects the pre-NeoVala hero image; see LatestBlog.vue.
+          hero: page.frontmatter.hero ?? 'default'
         }
       }))
       .sort((a, b) => b.frontmatter.date.localeCompare(a.frontmatter.date))

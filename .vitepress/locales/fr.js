@@ -9,14 +9,14 @@ export default {
   tagline: 'Développer des applications de manière naturelle et efficace',
   get_started: 'Commencer',
   view_source_code: 'Afficher le code source',
-  why_vala: 'Pourquoi Vala?',
+  why_vala: 'Pourquoi NeoVala?',
   why_vala_syntax: 'Syntaxe claire et familière - Basée sur C, C# et Java',
   why_vala_oop:
     "Orienté objet quand vous en avez besoin - Support intégré pour les classes, les interfaces, l'héritage et plus encore, mais vous pouvez également utiliser des fonctionnalités de programmation procédurale à la place.",
   why_vala_memory:
-    "Gestion automatique de la mémoire sans surcharge - Vala utilise le comptage de références par défaut, vous n'aurez donc pas à vous soucier de la gestion de la mémoire dans la plupart des programmes",
+    "Gestion automatique de la mémoire sans surcharge - NeoVala utilise le comptage de références par défaut, vous n'aurez donc pas à vous soucier de la gestion de la mémoire dans la plupart des programmes",
   why_vala_c_interop:
-    "Interopérabilité C - Utilisez des bibliothèques C basées sur GObject via des fichiers de liaison ou appelez des fonctions C directement depuis Vala",
+    "Interopérabilité C - Utilisez des bibliothèques C basées sur GObject via des fichiers de liaison ou appelez des fonctions C directement depuis NeoVala",
   why_vala_native:
     "Compilation en binaires natifs - Des temps d'exécution extrêmement rapides et aucun environnement de machine virtuelle ou d'exécution requis pour l'exécution",
   why_vala_modern_features:
@@ -30,14 +30,14 @@ export default {
 
   performance: 'Performance',
   performance_description:
-    'Vala est un langage de programmation polyvalent qui permet de créer des programmes performants facilement. Il offre également la possibilité de réutiliser du code C existant et de générer du code C à partir de Vala.',
+    'NeoVala est un langage de programmation polyvalent qui permet de créer des programmes performants facilement. Il offre également la possibilité de réutiliser du code C existant et de générer du code C à partir de NeoVala.',
 
   open_source: 'Open-Source',
   open_source_description:
-    'Vala est un logiciel gratuit et open-source. Il a une grande communauté qui contribue au compilateur et développe de nombreux outils.',
+    'NeoVala est un logiciel gratuit et open-source. Il a une grande communauté qui contribue au compilateur et développe de nombreux outils.',
   tooling_documentation: 'Documentation des outils vala',
 
-  learn_more_about_vala: 'En savoir plus sur Vala',
+  learn_more_about_vala: 'En savoir plus sur NeoVala',
   what_can_you_build: 'Que voulez-vous coder ?',
 
   gui_applications: 'Applications Graphique',
@@ -48,7 +48,7 @@ export default {
 
   command_line_programs: 'Programmes CLI/TUI',
   command_line_programs_description:
-    "Utilisez une grande bibliothèque standard et utilisez des charges d'autres bibliothèques disponibles pour une utilisation dans Vala.",
+    "Utilisez une grande bibliothèque standard et utilisez des charges d'autres bibliothèques disponibles pour une utilisation dans NeoVala.",
 
   libraries: 'Librairies',
   libraries_description:
@@ -62,27 +62,25 @@ export default {
 
   forums: 'Forums',
   forums_description:
-    "Posez des questions relatives à Vala dans les forums GNOME sous l'etiquette vala",
+    "Posez des questions relatives à Vala et NeoVala dans les forums GNOME sous l'etiquette vala",
   discourse_forums: 'Discourse Forums',
 
-  internals_chat: 'Internals Chat',
-  internals_chat_description:
-    "Parlez aux développeurs ou posez des questions sur la façon de contribuer à Vala, Il dispose également d'un canal IRC.",
-  matrix_room: 'Canal Matrix',
 
   community_server: 'Serveur communautaire',
-  community_server_description: 'Connectez-vous avec la communauté sur le serveur Discord.',
+  community_server_description:
+    'Discutez avec la communauté et les développeurs, posez vos questions ou découvrez comment contribuer sur le serveur Discord.',
   discord_server: 'Discord Serveur',
 
   social_media: 'Réseau sociaux',
-  follow_vala_project: 'Suivez le projet Vala sur ces plateformes',
+  follow_vala_project: 'Suivez le projet NeoVala sur ces plateformes',
   made_by_vala_community: 'Site web communautaire',
   view_website_source_code: 'Code source du site',
 
   languages: 'Langues:',
   license_description: 'Ce site est sous licence:',
 
-  default_image_description: "un fond violet avec du texte blanc centré c'est signé 'Vala'.",
+  default_image_description: "un fond violet avec du texte blanc centré c'est signé 'NeoVala'.",
+  legacy_image_description: "un fond violet avec du texte blanc centré c'est signé 'Vala'.",
 
   page_not_found: 'Erreur 404 - Page non trouvé',
   page_not_found_description: "la page que vous avez demandée n'existe plus.",
@@ -91,14 +89,13 @@ export default {
 
   current_versions: "Versions actuelles",
   install_how: "Comment installer",
-  stable: "Stable",
-  stable_lts: "Stable à long terme",
   devel: "Développement",
 
   roadmap: "Feuille de route",
+  governance: 'Gouvernance',
 
-  site_title: 'Langage de programmation Vala',
+  site_title: 'Langage de programmation NeoVala',
   site_description:
-    'Vala est un langage de programmation orienté objet avec un compilateur autonome qui génère du code C et utilise le système de types GObject.',
+    'NeoVala est un langage de programmation orienté objet avec un compilateur autonome qui génère du code C et utilise le système de types GObject.',
   lang_label: 'Français'
 }

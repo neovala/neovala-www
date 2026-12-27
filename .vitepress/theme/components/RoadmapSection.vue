@@ -1,11 +1,8 @@
 <script setup>
 import { computed } from 'vue'
-import { useI18n } from '../composables/useI18n.js'
-import { useSiteData } from '../composables/useSiteData.js'
+import { useI18n, localeLink } from '../composables/useI18n.js'
 
 const { t } = useI18n()
-const site = useSiteData()
-
 </script>
 
 <template>
@@ -13,9 +10,8 @@ const site = useSiteData()
     <h2>{{ t.roadmap }}</h2>
     <ul>
       <li>
-        <a
-          :href="site.roadmap_url"
-        >
+        <!-- The roadmap is only written in English. -->
+        <a :href="localeLink('en', '/roadmap/')">
           {{ t.roadmap }}
         </a>
       </li>

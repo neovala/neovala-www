@@ -3,32 +3,35 @@ import { localeMessages, supportedLocales, defaultLocale } from './locales/index
 import { site } from './data/site.js'
 import valaGrammar from './shiki/vala.tmLanguage.json'
 
+// The site is served from the root of its domain. Both can be overridden
+// to build for a sub-path or another origin.
+const base = process.env.SITE_BASE ?? '/'
+const siteUrl = process.env.SITE_URL ?? site.base_url
+const withBase = (path) => `${base.replace(/\/$/, '')}${path}`
+
+const embedImage = `${siteUrl.replace(/\/$/, '')}/img/neovala-hero-wide.png`
+
 const commonHead = [
   ['meta', { name: 'theme-color', content: '#7239b3' }],
-  ['meta', { name: 'msapplication-TileColor', content: '#a56de2' }],
-  ['meta', { name: 'msapplication-TileImage', content: '/ms-icon-144x144.png' }],
-  ['link', { rel: 'manifest', href: '/manifest.json' }],
-  ['link', { type: 'text/plain', rel: 'author', href: '/humans.txt' }],
-  ['link', { rel: 'apple-touch-icon', sizes: '57x57', href: '/apple-icon-57x57.png' }],
-  ['link', { rel: 'apple-touch-icon', sizes: '60x60', href: '/apple-icon-60x60.png' }],
-  ['link', { rel: 'apple-touch-icon', sizes: '72x72', href: '/apple-icon-72x72.png' }],
-  ['link', { rel: 'apple-touch-icon', sizes: '76x76', href: '/apple-icon-76x76.png' }],
-  ['link', { rel: 'apple-touch-icon', sizes: '114x114', href: '/apple-icon-114x114.png' }],
-  ['link', { rel: 'apple-touch-icon', sizes: '120x120', href: '/apple-icon-120x120.png' }],
-  ['link', { rel: 'apple-touch-icon', sizes: '144x144', href: '/apple-icon-144x144.png' }],
-  ['link', { rel: 'apple-touch-icon', sizes: '152x152', href: '/apple-icon-152x152.png' }],
-  ['link', { rel: 'apple-touch-icon', sizes: '180x180', href: '/apple-icon-180x180.png' }],
-  ['link', { rel: 'icon', type: 'image/png', sizes: '192x192', href: '/android-icon-192x192.png' }],
-  ['link', { rel: 'icon', type: 'image/png', sizes: '32x32', href: '/favicon-32x32.png' }],
-  ['link', { rel: 'icon', type: 'image/png', sizes: '96x96', href: '/favicon-96x96.png' }],
-  ['link', { rel: 'icon', type: 'image/png', sizes: '16x16', href: '/favicon-16x16.png' }],
+  ['meta', { name: 'apple-mobile-web-app-title', content: 'NeoVala' }],
+  ['meta', { property: 'og:image', content: embedImage }],
+  ['meta', { property: 'og:image:width', content: '1200' }],
+  ['meta', { property: 'og:image:height', content: '630' }],
+  ['meta', { name: 'twitter:card', content: 'summary_large_image' }],
+  ['meta', { name: 'twitter:image', content: embedImage }],
+  ['link', { rel: 'icon', type: 'image/png', sizes: '96x96', href: withBase('/favicon-96x96.png') }],
+  ['link', { rel: 'icon', type: 'image/svg+xml', href: withBase('/favicon.svg') }],
+  ['link', { rel: 'shortcut icon', href: withBase('/favicon.ico') }],
+  ['link', { rel: 'apple-touch-icon', sizes: '180x180', href: withBase('/apple-touch-icon.png') }],
+  ['link', { rel: 'manifest', href: withBase('/site.webmanifest') }],
+  ['link', { type: 'text/plain', rel: 'author', href: withBase('/humans.txt') }],
   [
     'link',
     {
       rel: 'alternate',
       type: 'application/atom+xml',
-      title: 'Vala - Feed',
-      href: '/atom.xml'
+      title: 'NeoVala - Feed',
+      href: withBase('/atom.xml')
     }
   ]
 ]
@@ -61,6 +64,8 @@ function buildLocales() {
             link: code === defaultLocale ? '/#community' : `/${code}/#community`
           },
           { text: t.blog, link: code === defaultLocale ? '/blog/' : `/${code}/blog/` },
+          // Governance is only written in English.
+          { text: t.governance, link: '/governance/' },
           { text: t.source_code, link: site.language_source_code_url }
         ]
       }
@@ -77,9 +82,10 @@ function buildLocales() {
 export default defineConfig({
   title: site.title,
   description: site.description,
+  base,
   cleanUrls: true,
   lastUpdated: false,
-  sitemap: { hostname: site.base_url },
+  sitemap: { hostname: new URL(siteUrl).origin },
 
   // Only the per-locale content trees at the repo root and inside each
   // locale folder should produce pages. Everything else - contributor

@@ -73,6 +73,17 @@ body > div {
   flex: 1 1 0%;
 }
 
+// VitePress mounts the header, content and footer inside `#app`, so it has to
+// pass the full height on for the footer to reach the bottom of short pages.
+#app {
+  display: flex;
+  flex-direction: column;
+}
+
+#app > .container {
+  flex: 1 0 auto;
+}
+
 .container.error-404 {
   display: flex;
   align-items: center;

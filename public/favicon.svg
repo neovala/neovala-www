@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" fill="none"><metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/"><rdf:Description><dc:creator>RealFaviconGenerator</dc:creator><dc:source>https://realfavicongenerator.net</dc:source></rdf:Description></rdf:RDF></metadata><rect width="1024" height="1024" fill="#7239B3"></rect><g filter="url(#filter0_d_3_12)">
+<path d="M581.67 664.6C560.47 664.6 545.07 658.2 535.47 645.4C525.87 632.6 521.07 616.4 521.07 596.8C521.07 588.4 522.07 579 524.07 568.6C526.07 557.8 528.07 547.4 530.07 537.4C532.47 527.4 534.07 521 534.87 518.2C538.07 504.2 541.07 490.4 543.87 476.8C546.67 463.2 548.07 452.2 548.07 443.8C548.07 423.4 540.87 413.2 526.47 413.2C516.07 413.2 506.87 418.4 498.87 428.8C490.87 438.8 484.47 452 479.67 468.4L438.87 661H352.47L416.07 361H502.47L495.87 392.2C515.87 369.8 539.27 358.6 566.07 358.6C586.47 358.6 602.67 364.2 614.67 375.4C626.67 386.6 632.67 403.6 632.67 426.4C632.67 438 631.27 451 628.47 465.4C625.67 479.4 621.67 496.6 616.47 517C613.27 529.4 610.27 541.6 607.47 553.6C605.07 565.2 603.87 574.4 603.87 581.2C603.87 589.2 605.67 595.4 609.27 599.8C612.87 604.2 619.07 606.4 627.87 606.4C637.47 606.4 644.07 605.2 647.67 602.8C645.27 623.2 637.87 638.6 625.47 649C613.47 659.4 598.87 664.6 581.67 664.6Z" fill="white"></path>
+</g><g filter="url(#filter1_d_3_12)">
+<path d="M732 237L742.193 329.601L825 341L742.193 352.399L732 445L721.807 352.399L639 341L721.807 329.601L732 237Z" fill="white"></path>
+</g><defs>
+<filter id="filter0_d_3_12" x="348.469" y="358.6" width="303.2" height="314" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"></feFlood>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"></feColorMatrix>
+<feOffset dy="4"></feOffset>
+<feGaussianBlur stdDeviation="2"></feGaussianBlur>
+<feComposite in2="hardAlpha" operator="out"></feComposite>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.25 0"></feColorMatrix>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_3_12"></feBlend>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_3_12" result="shape"></feBlend>
+</filter>
+<filter id="filter1_d_3_12" x="635" y="237" width="194" height="216" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"></feFlood>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"></feColorMatrix>
+<feOffset dy="4"></feOffset>
+<feGaussianBlur stdDeviation="2"></feGaussianBlur>
+<feComposite in2="hardAlpha" operator="out"></feComposite>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.25 0"></feColorMatrix>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_3_12"></feBlend>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_3_12" result="shape"></feBlend>
+</filter>
+</defs></svg>

@@ -1,7 +1,7 @@
 ---
 layout: home
-title: Vala Programming Language
-description: Vala is an object-oriented programming language with a self-hosting compiler that generates C code and uses the GObject type system.
+title: NeoVala Programming Language
+description: NeoVala is an object-oriented programming language with a self-hosting compiler that generates C code and uses the GObject type system.
 ---
 
 ```vala
