@@ -22,7 +22,7 @@ We suggest having at least three to five Core Maintainers at any given time. The
 
 Anyone is free to put themselves forward, or to nominate someone else, to be considered for a Core Maintainer role. The Lead Maintainer can appoint new Core Maintainers. If the Core Maintainers cannot get in contact with the Lead Maintainer for 14 days, they can appoint new Core Maintainers themselves.
 
-A Core Maintainer who has been inactive for one year can be removed from the role by the Lead Maintainer, or by the founder under the [founder fail-safe](#founder-fail-safe), usually in an emergency where action needs to be taken quickly.
+A Core Maintainer who has been inactive for one year can be removed from the role by the Lead Maintainer, or by a [fail-safe](#fail-safe), usually in an emergency where action needs to be taken quickly.
 
 Where this charter refers to the most senior Core Maintainer or steward, it means the one who has held that role consecutively for the longest time.
 
@@ -32,8 +32,8 @@ If people are tied for seniority:
 
 1. The people in the tie decide amongst themselves who steps up.
 2. If they cannot, people in higher roles decide for them.
-3. If nobody in a higher role is available, the founder decides under the [founder fail-safe](#founder-fail-safe).
-4. If the founder cannot be contacted for 7 days, or an urgent issue needs a decision in less than 7 days and the founder cannot be contacted in time, the tie is settled for that instance by a game of chance, such as a dice roll or rock, paper, scissors.
+3. If nobody in a higher role is available, a [fail-safe](#fail-safe) decides.
+4. If no fail-safe can be contacted for 7 days, or an urgent issue needs a decision in less than 7 days and no fail-safe can be contacted in time, the tie is settled for that instance by a game of chance, such as a dice roll or rock, paper, scissors.
 
 ## Lead Maintainer
 
@@ -46,13 +46,28 @@ If the Lead Maintainer is inactive for one year:
 1. The most senior of the other Core Maintainers is granted the role if they put themselves forward.
 2. If, after 14 days, the Lead Maintainer has not become active again and the most senior Core Maintainer has not put themselves forward, the Core Maintainers decide amongst themselves who becomes the Lead Maintainer.
 
-## Founder fail-safe
+## Fail-safe
 
-The founder of NeoVala, Colin Kiama, always has the permissions of the Lead Maintainer, even when not explicitly holding the role. This is a fail-safe, so that the project can keep moving if all Core Maintainers are inactive for a period of time. If the founder and the Lead Maintainer disagree, the Lead Maintainer's decision wins.
+A fail-safe is a person with Fail-safe permissions. A fail-safe always has the permissions of the Lead Maintainer, even when not explicitly holding the role. This is so that the project does not stagnate, for example if all Core Maintainers are inactive for a period of time. If a fail-safe and the Lead Maintainer disagree, the Lead Maintainer's decision wins. If the two fail-safes disagree while the Lead Maintainer is unavailable, the founder's decision wins.
+
+There are two fail-safes:
+
+- **The founder:** the founder of NeoVala, Colin Kiama, is a fail-safe for as long as they live.
+- **The second fail-safe:** the most senior Core Maintainer who is neither the founder nor the Lead Maintainer.
+
+The second fail-safe's permissions pass to the next eligible person when the holder:
+
+- becomes the Lead Maintainer,
+- passes away, or
+- declares that they no longer want to be a fail-safe.
+
+If there is no eligible Core Maintainer, the most senior steward who is not the founder is the second fail-safe, and the permissions pass on under the same conditions.
+
+If the founder passes away, only the second fail-safe remains.
 
 ## If there are no Core Maintainers
 
-In the unlikely event that every Core Maintainer position is vacant, the three most senior stewards automatically become Core Maintainers. The most senior of those three becomes the Lead Maintainer. If there are fewer than three stewards, all who are available step up. If that fails, the founder keeps the project moving under the [founder fail-safe](#founder-fail-safe).
+In the unlikely event that every Core Maintainer position is vacant, the three most senior stewards automatically become Core Maintainers. The most senior of those three becomes the Lead Maintainer. If there are fewer than three stewards, all who are available step up. If that fails, a [fail-safe](#fail-safe) keeps the project moving.
 
 ## Areas and stewards
 
