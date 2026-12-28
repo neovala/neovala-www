@@ -9,9 +9,9 @@ NeoVala is run by several people who each look after part of the project. This p
 
 ## Core Maintainers
 
-Core Maintainers set the project's direction, own the charter, and decide when a discussion in one area cannot reach agreement.
+Core Maintainers set the project's direction, own the charter, and decide when a discussion in one area cannot reach agreement. The Lead Maintainer has the ultimate final say on any decision across the project.
 
-- Colin Kiama ([colinkiama](https://github.com/colinkiama)) - Lead Maintainer. Currently covers every area until stewards are named.
+- Colin Kiama ([colinkiama](https://github.com/colinkiama)) - Lead Maintainer. Founder of NeoVala. Currently covers every area until stewards are named.
 
 ## Stewards
 
