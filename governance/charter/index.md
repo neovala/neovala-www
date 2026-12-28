@@ -13,7 +13,46 @@ This charter says how NeoVala is run. It is short on purpose: the project is vol
 - **Reviewer:** a trusted contributor with code review rights in one area. Their approval of a code change allows the merge checks to pass. Reviewers do not have merge rights.
 - **Community helper:** someone who looks after onboarding, events, mentoring or communications. Membership is open and informal.
 - **Steward:** a person responsible for one area of the project. The Core Maintainers appoint stewards.
-- **Core Maintainer:** a member of the group that holds final responsibility for the project. The aim is a group of three to five people, drawn from active maintainers. The Core Maintainers set the project's direction, own this charter, and decide when a discussion in one area cannot reach agreement.
+- **Core Maintainer:** a member of the group that holds responsibility for the project. The Core Maintainers set the project's direction, own this charter, and decide when a discussion in one area cannot reach agreement.
+- **Lead Maintainer:** the one Core Maintainer who has the ultimate final say on any decision across the project.
+
+## Core Maintainers
+
+We suggest having at least three to five Core Maintainers at any given time. There can be more than five, up to a hard limit of ten.
+
+Anyone is free to put themselves forward, or to nominate someone else, to be considered for a Core Maintainer role. The Lead Maintainer can appoint new Core Maintainers. If the Core Maintainers cannot get in contact with the Lead Maintainer for 14 days, they can appoint new Core Maintainers themselves.
+
+A Core Maintainer who has been inactive for one year can be removed from the role by the Lead Maintainer, or by the founder under the [founder fail-safe](#founder-fail-safe), usually in an emergency where action needs to be taken quickly.
+
+Where this charter refers to the most senior Core Maintainer or steward, it means the one who has held that role consecutively for the longest time.
+
+## Ties in seniority
+
+If people are tied for seniority:
+
+1. The people in the tie decide amongst themselves who steps up.
+2. If they cannot, people in higher roles decide for them.
+3. If nobody in a higher role is available, the founder decides under the [founder fail-safe](#founder-fail-safe).
+4. If the founder cannot be contacted for 7 days, or an urgent issue needs a decision in less than 7 days and the founder cannot be contacted in time, the tie is settled for that instance by a game of chance, such as a dice roll or rock, paper, scissors.
+
+## Lead Maintainer
+
+The current Lead Maintainer can appoint anyone they want as their replacement. A replacement who is not already a Core Maintainer becomes one, within the limit of ten.
+
+If the Lead Maintainer role is vacant, the most senior Core Maintainer is automatically assigned to it.
+
+If the Lead Maintainer is inactive for one year:
+
+1. The most senior of the other Core Maintainers is granted the role if they put themselves forward.
+2. If, after 14 days, the Lead Maintainer has not become active again and the most senior Core Maintainer has not put themselves forward, the Core Maintainers decide amongst themselves who becomes the Lead Maintainer.
+
+## Founder fail-safe
+
+The founder of NeoVala, Colin Kiama, always has the permissions of the Lead Maintainer, even when not explicitly holding the role. This is a fail-safe, so that the project can keep moving if all Core Maintainers are inactive for a period of time. If the founder and the Lead Maintainer disagree, the Lead Maintainer's decision wins.
+
+## If there are no Core Maintainers
+
+In the unlikely event that every Core Maintainer position is vacant, the three most senior stewards automatically become Core Maintainers. The most senior of those three becomes the Lead Maintainer. If there are fewer than three stewards, all who are available step up. If that fails, the founder keeps the project moving under the [founder fail-safe](#founder-fail-safe).
 
 ## Areas and stewards
 
@@ -36,6 +75,8 @@ Community helpers look after the people side of the project: onboarding, events,
 1. Most decisions happen in the open, in an issue or pull request, and are settled by lazy consensus: if nobody with a stake in the area objects, the change goes ahead.
 2. If there is disagreement, the steward and the area's active maintainers decide by consensus.
 3. If that stalls, the Core Maintainers decide. Decisions that cross areas go straight to the Core Maintainers.
+
+The Lead Maintainer has the ultimate final say on any decision.
 
 ## Merging changes
 
