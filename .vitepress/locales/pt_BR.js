@@ -10,19 +10,19 @@ export default {
   get_started: 'Começar',
   view_source_code: 'Ver o código-fonte',
   why_vala: 'Por que NeoVala?',
-  why_vala_syntax: 'Clear and familiar syntax - Based on C, C# and Java',
+  why_vala_syntax: 'Sintaxe clara e familiar - Baseada em C, C# e Java',
   why_vala_oop:
-    'Object-oriented when you need it - Built-in support for classes, interfaces, inheritance and more, but you can also just use procedural programming features instead.',
+    'Orientação a objetos quando você precisa - Suporte integrado a classes, interfaces, herança e muito mais, mas você também pode usar apenas recursos de programação procedural.',
   why_vala_memory:
-    "Automatic memory management without overhead - NeoVala uses ref counting by default, so you won't have to worry about managing memory in most programs",
+    'Gerenciamento automático de memória sem sobrecarga - NeoVala usa contagem de referências por padrão, então você não precisa se preocupar com o gerenciamento de memória na maioria dos programas',
   why_vala_c_interop:
-    'C interoperability - Use GObject-based C Libraries via binding files or call C functions directly from NeoVala',
+    'Interoperabilidade com C - Use bibliotecas C baseadas em GObject por meio de arquivos de binding ou chame funções C diretamente a partir do NeoVala',
   why_vala_native:
-    'Compiles to native binaries - Extremely fast program execution times and no virtual machine or runtime environment is required to be installed for execution',
+    'Compila para binários nativos - Tempos de execução extremamente rápidos e nenhuma máquina virtual ou ambiente de execução precisa ser instalado para executar',
   why_vala_modern_features:
-    'Modern language features - Type inference, null safety, generics, lambdas, async/await',
+    'Recursos modernos da linguagem - Inferência de tipos, segurança contra valores nulos, genéricos, lambdas, async/await',
   why_vala_gobject:
-    'First-class <a href="https://docs.gtk.org/gobject/">GObject</a> and <a href="https://www.gtk.org/">GTK</a> support - Optional, but unmatched when you need it',
+    'Suporte de primeira classe a <a href="https://docs.gtk.org/gobject/">GObject</a> e <a href="https://www.gtk.org/">GTK</a> - Opcional, mas incomparável quando você precisa dele',
 
   productivity: 'Produtividade',
   productivity_description:
@@ -87,12 +87,12 @@ export default {
     'A URL pode estar escrita errado ou a página solicitada pode não existir mais.',
   go_home: 'Ir para o Início',
 
-  current_versions: 'Current Versions',
-  install_how: 'How to install',
-  devel: 'Development',
+  current_versions: 'Versões atuais',
+  install_how: 'Como instalar',
+  devel: 'Desenvolvimento',
 
-  roadmap: 'Roadmap',
-  governance: 'Governance',
+  roadmap: 'Roteiro',
+  governance: 'Governança',
 
   site_title: 'Linguagem de Programação NeoVala',
   site_description:
